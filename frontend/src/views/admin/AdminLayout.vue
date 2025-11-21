@@ -18,6 +18,9 @@
             <router-link to="/admin/competitions">Competitions</router-link>
           </li>
           <li>
+            <router-link to="/admin/analytics">Analytics</router-link>
+          </li>
+          <li>
             <router-link to="/admin/championships">Championships</router-link>
           </li>
         </ul>

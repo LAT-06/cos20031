@@ -14,6 +14,7 @@ const scoreRoutes = require("./routes/scores");
 const competitionRoutes = require("./routes/competitions");
 const championshipRoutes = require("./routes/championships");
 const metadataRoutes = require("./routes/metadata");
+const analyticsRoutes = require("./routes/analytics");
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -37,6 +38,7 @@ app.use("/api/rounds", roundRoutes);
 app.use("/api/scores", scoreRoutes);
 app.use("/api/competitions", competitionRoutes);
 app.use("/api/championships", championshipRoutes);
+app.use("/api/analytics", analyticsRoutes);
 app.use("/api", metadataRoutes); // classes, divisions, categories
 
 // 404 handler

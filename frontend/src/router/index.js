@@ -49,6 +49,11 @@ const routes = [
         component: () => import("@/views/admin/Competitions.vue"),
       },
       {
+        path: "analytics",
+        name: "AdminAnalytics",
+        component: () => import("@/views/admin/Analytics.vue"),
+      },
+      {
         path: "scores",
         name: "AdminScores",
         component: () => import("@/views/admin/Scores.vue"),
